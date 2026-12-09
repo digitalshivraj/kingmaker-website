@@ -1,7 +1,7 @@
 ---
 import type { Lang } from '../i18n/utils';
 interface Props {
-  variant: 'lodge' | 'citizen' | 'booth' | 'subsidy' | 'idcard' | 'opd' | 'queue' | 'logistics';
+  variant: 'lodge' | 'citizen' | 'booth' | 'subsidy' | 'idcard' | 'opd' | 'queue' | 'logistics' | 'leads';
   title: string;
   compact?: boolean;
   lang?: Lang;
@@ -18,6 +18,7 @@ const strings = {
     opd: { stats: ['OPD today', 'Waiting', 'IPD beds'], hd: ['Token', 'Patient', 'Doctor', 'Status'], rows: [['A-21', 'Ramesh Kale', 'Dr. Deshmukh', 'In room'], ['A-22', 'Savita Joshi', 'Dr. Deshmukh', 'Waiting'], ['B-07', 'Ajay Pawar', 'Dr. Rane', 'Pharmacy']] },
     queue: { app: 'Devdoot', token: 'Your token', now: 'Now serving: 11', eta: 'Estimated wait: 25 minutes', doc: 'Dr. A. Deshmukh, Paediatrics' },
     logistics: { stats: ['Bookings today', 'Franchises', 'On time'], steps: ['Booked', 'Picked up', 'In transit', 'Out for delivery', 'Delivered'], hd: ['AWB', 'Route', 'Franchise', 'Status'], rows: [['MH 48213', 'Pune to Patna', 'Hadapsar', 'In transit'], ['MH 48219', 'Mumbai to Muzaffarpur', 'Thane', 'Picked up']] },
+    leads: { stats: ['Leads today', 'Real buyers', 'Stopped'], hd: ['Lead', 'Source', 'Checked', 'Status'], rows: [['Sneha Kulkarni', 'Facebook ad', 'Passed 6 checks', 'Sent to team'], ['Imran Shaikh', 'Google ad', 'Passed 6 checks', 'Booked'], ['98xxx 00000', 'Instagram ad', 'Fake number', 'Held'], ['Amit Jadhav', 'Facebook ad', 'Passed 6 checks', 'Call later']] },
     names: ['Aarav Kumar', 'Priya Singh', 'Rohan Das'],
   },
   mr: {
@@ -29,6 +30,7 @@ const strings = {
     opd: { stats: ['आज OPD', 'प्रतीक्षेत', 'IPD खाटा'], hd: ['टोकन', 'रुग्ण', 'डॉक्टर', 'स्थिती'], rows: [['A-21', 'रमेश काळे', 'डॉ. देशमुख', 'आत'], ['A-22', 'सविता जोशी', 'डॉ. देशमुख', 'प्रतीक्षेत'], ['B-07', 'अजय पवार', 'डॉ. राणे', 'औषधालय']] },
     queue: { app: 'देवदूत', token: 'तुमचा टोकन', now: 'सध्या सुरू: 11', eta: 'अंदाजे वेळ: 25 मिनिटे', doc: 'डॉ. ए. देशमुख, बालरोग' },
     logistics: { stats: ['आजची बुकिंग', 'फ्रँचायझी', 'वेळेवर'], steps: ['बुकिंग', 'उचलले', 'मार्गावर', 'डिलिव्हरीसाठी निघाले', 'पोहोचले'], hd: ['AWB', 'मार्ग', 'फ्रँचायझी', 'स्थिती'], rows: [['MH 48213', 'पुणे ते पाटणा', 'हडपसर', 'मार्गावर'], ['MH 48219', 'मुंबई ते मुझफ्फरपूर', 'ठाणे', 'उचलले']] },
+    leads: { stats: ['आजच्या लीड', 'खरे ग्राहक', 'थांबवल्या'], hd: ['लीड', 'स्रोत', 'तपासणी', 'स्थिती'], rows: [['स्नेहा कुलकर्णी', 'फेसबुक जाहिरात', '6 तपासण्या पास', 'टीमकडे पाठवली'], ['इम्रान शेख', 'गुगल जाहिरात', '6 तपासण्या पास', 'बुकिंग'], ['98xxx 00000', 'इंस्टाग्राम जाहिरात', 'खोटा नंबर', 'थांबवली'], ['अमित जाधव', 'फेसबुक जाहिरात', '6 तपासण्या पास', 'नंतर कॉल']] },
     names: ['आरव कुमार', 'प्रिया सिंह', 'रोहन दास'],
   },
 };
@@ -130,6 +132,23 @@ const amounts = ['₹ 18,500', '₹ 22,000', '₹ 18,500'];
             <div class="row hd">{T.opd.hd.map((h) => <span>{h}</span>)}</div>
             {T.opd.rows.map((r) => (
               <div class="row"><span>{r[0]}</span><span>{r[1]}</span><span>{r[2]}</span><span>{r[3]}</span></div>
+            ))}
+          </div>
+        </>
+      )
+    }
+    {
+      variant === 'leads' && (
+        <>
+          <div class="stats">
+            <div><b>64</b><span>{T.leads.stats[0]}</span></div>
+            <div><b>41</b><span>{T.leads.stats[1]}</span></div>
+            <div class="warn"><b>23</b><span>{T.leads.stats[2]}</span></div>
+          </div>
+          <div class="rows">
+            <div class="row hd">{T.leads.hd.map((h) => <span>{h}</span>)}</div>
+            {T.leads.rows.map((r, i) => (
+              <div class:list={['row', { flag: i === 2 }]}><span>{r[0]}</span><span>{r[1]}</span><span>{r[2]}</span><span>{r[3]}</span></div>
             ))}
           </div>
         </>

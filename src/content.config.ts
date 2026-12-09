@@ -23,7 +23,7 @@ const products = defineCollection({
     tagline: z.string(),
     sector: z.string(),
     order: z.number(),
-    mock: z.enum(['lodge', 'citizen', 'booth', 'subsidy', 'opd', 'idcard', 'queue', 'logistics']),
+    mock: z.enum(['lodge', 'citizen', 'booth', 'subsidy', 'opd', 'idcard', 'queue', 'logistics', 'leads']),
     status: z.string(),
     photo: z.string(),
     highlights: z.array(z.string()),

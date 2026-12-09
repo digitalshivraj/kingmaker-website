@@ -142,6 +142,7 @@ const en = {
     place: 'Parbhani and Pune, Maharashtra, India',
     waLabel: '(WhatsApp)',
     devdoot: 'Devdoot Care, our patient booking and queue platform, is owned and operated by Kingmaker Enterprises.',
+    streakstone: 'Streakstone, our lead testing platform for businesses that run ads, is a product of Kingmaker Enterprises.',
   },
   common: {
     hours: 'Monday to Saturday, 10 am to 7 pm',
@@ -553,6 +554,7 @@ const mr: Dict = {
     place: 'परभणी आणि पुणे, महाराष्ट्र, भारत',
     waLabel: '(व्हॉट्सॲप)',
     devdoot: 'देवदूत केअर (Devdoot Care) हा रुग्ण बुकिंग आणि रांग प्लॅटफॉर्म किंगमेकर एंटरप्रायझेसच्या मालकीचा आहे आणि किंगमेकर एंटरप्रायझेसच तो चालवते.',
+    streakstone: 'स्ट्रीकस्टोन (Streakstone) हे जाहिराती चालवणाऱ्या व्यवसायांसाठीचे लीड तपासणी प्लॅटफॉर्म किंगमेकर एंटरप्रायझेसचे उत्पादन आहे.',
   },
   common: {
     hours: 'सोमवार ते शनिवार, सकाळी 10 ते सायंकाळी 7',

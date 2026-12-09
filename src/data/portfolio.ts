@@ -123,6 +123,16 @@ export const projects: Project[] = [
     product: 'devdoot',
   },
   {
+    name: 'Streakstone',
+    marathi: 'स्ट्रीकस्टोन',
+    sector: 'Marketing and AI',
+    summary: 'Lead testing platform for businesses that run ads: every lead is checked the second it arrives, confirmed on WhatsApp and by call, and only real buyers reach the sales team. Live at streakstone.com.',
+    summaryMr: 'जाहिराती चालवणाऱ्या व्यवसायांसाठी लीड तपासणी प्लॅटफॉर्म: प्रत्येक लीड येताक्षणी तपासली जाते, व्हॉट्सॲप आणि कॉलने पक्की केली जाते, आणि फक्त खरे ग्राहक विक्री टीमकडे पोहोचतात. streakstone.com वर सुरू.',
+    stack: 'Web app, WhatsApp automation, Meta and Google reporting',
+    status: 'Live',
+    product: 'streakstone',
+  },
+  {
     name: 'CareSync',
     marathi: 'केअरसिंक',
     sector: 'Healthcare',
