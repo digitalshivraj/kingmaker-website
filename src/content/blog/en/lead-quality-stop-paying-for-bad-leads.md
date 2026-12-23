@@ -25,6 +25,8 @@ The typical junk falls into a few types:
 
 None of this is fraud by the ad platform. It is what happens when the only thing you ask the platform for is a submitted form.
 
+To see how much of this is in your own leads, upload last month's file to the [free lead audit](https://streakstone.com/audit) from [Streakstone](/products/streakstone/), our lead checking product. It shows the wrong numbers, repeats and junk names, and which ads sent them. The file is not saved.
+
 ## Three checks before a lead reaches sales
 
 A **lead firewall** is a set of automatic checks that sit between the ad form and your sales team. Every lead passes through them in order, and only then appears on a caller's screen.
